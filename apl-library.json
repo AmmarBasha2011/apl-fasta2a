@@ -3,7 +3,7 @@
  "package": "fasta2a",
  "version": "1.0.0",
  "title": "مكتبة fasta2a للغة APL",
- "description": "مكتبة fasta2a للغة APL. كلمات عربية للغة APL تلف حزمة fasta2a.",
+ "description": "تشغيل وكيل ذكاء اصطناعي كخادم A2A بأسماء عربية: تطبيق FastA2A ووسيط المهام.",
  "entry": "fasta2a_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
