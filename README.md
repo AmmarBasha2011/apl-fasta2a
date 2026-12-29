@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة fasta2a للغة APL
 
 مكتبة fasta2a للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `fasta2a`.
